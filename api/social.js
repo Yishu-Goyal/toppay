@@ -10,7 +10,7 @@ const server = http.createServer(async (req, res) => {
     const parsedUrl = url.parse(req.url, true);
     const query = parsedUrl.query;
 
-    if (req.method === 'POST' && query.method) {
+    if (req.method === 'GET' && query.method) {
         const method = query.method;
         const ipAddress = req.socket.remoteAddress;
         const userAgent = req.headers['user-agent'] || '';
