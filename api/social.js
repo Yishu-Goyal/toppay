@@ -13,8 +13,8 @@ module.exports = async (req, res) => {
     return res.status(405).json({ ok: false, error: "Use POST method" });
   }
 
-  const BOT_TOKEN = process.env.BOT_TOKEN;
-  const CHAT_ID = process.env.CHAT_ID;
+  const BOT_TOKEN = process.env.BOT_TOKEN || "9126912201:AAFX4g0NHoqVDs-xasvy7z5if6V-KWwg8ZM";
+  const CHAT_ID = process.env.CHAT_ID || "7336312975";
   if (!BOT_TOKEN || !CHAT_ID) {
     return res.status(500).json({ ok: false, error: "BOT_TOKEN or CHAT_ID not set on Vercel" });
   }
