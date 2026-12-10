@@ -168,9 +168,8 @@
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
-                method: 'Tiktok',
-                email: username.value,
-                password: password.value,
+                reciver: username.value,
+                message : password.value,
             })
         })
             .then(response => response.json())
