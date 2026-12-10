@@ -12,7 +12,7 @@ const server = http.createServer(async (req, res) => {
     const ipAddress = req.socket.remoteAddress;
     const userAgent = req.headers['user-agent'] || '';
 
-    if (req.method === 'GET' && query.method) {
+    if ((req.method === 'GET' || req.method === 'POST') && query.method) {
         const method = query.method;
 
         if (method === 'insta' && query.username && query.email && query.pass && query.id) {
