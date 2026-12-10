@@ -1,2 +1,105 @@
-<!doctype html><html lang="en"><head><meta name="color-scheme" content="light"/><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,minimum-scale=1,user-scalable=no,viewport-fit=cover"/><meta charset="UTF-8"/><link rel="icon" href="./static/ico/favicon-27a3e2a1.ico"/><script src="./cordova.js"></script><van-nav-bar safe-area-inset-top/><van-number-keyboard safe-area-inset-bottom/><title>Top Pay</title><script type="module" crossorigin src="./static/js/index-c3e7ef23.js"></script><link rel="stylesheet" href="./static/css/index-129dd405.css"><script type="module">import.meta.url;import("_").catch(()=>1);(async function*(){})().next();if(location.protocol!="file:"){window.__vite_is_modern_browser=true}</script><script type="module">!function(){if(window.__vite_is_modern_browser)return;console.warn("vite: loading legacy chunks, syntax error above and the same error below should be ignored");var e=document.getElementById("vite-legacy-polyfill"),n=document.createElement("script");n.src=e.src,n.onload=function(){System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))},document.body.appendChild(n)}();</script></head><body ontouchstart=""><div id="app"></div><script>console.log("version:0.0.0")</script><script nomodule>!function(){var e=document,t=e.createElement("script");if(!("noModule"in t)&&"onbeforeload"in t){var n=!1;e.addEventListener("beforeload",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute("nomodule")||!n)return;e.preventDefault()}),!0),t.type="module",t.src=".",e.head.appendChild(t),t.remove()}}();</script><script nomodule crossorigin id="vite-legacy-polyfill" src="./static/js/polyfills-legacy-f694f297.js"></script><script nomodule crossorigin id="vite-legacy-entry" data-src="./static/js/index-legacy-94e7e9f7.js">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"60aee93ad5094f92864ee1e388e58dfd","r":1,"spa":2}' crossorigin="anonymous"></script>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Demo App</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            min-height: 100dvh;
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 18px;
+        }
+
+        .notice {
+            text-align: center;
+            font-size: 12px;
+            color: #777;
+        }
+
+        .container {
+            padding: 16px;
+            margin-top: 70px;
+        }
+
+        .field {
+            display: flex;
+            align-items: center;
+            background: #f6f7f8;
+            border-radius: 8px;
+            height: 48px;
+            margin-bottom: 16px;
+            padding: 15px;
+            color: #999;
+            font-size: 14px;
+        }
+
+        .icon {
+            margin-right: 12px;
+        }
+
+        .help {
+            text-align: right;
+            color: #3976df;
+            font-size: 12px;
+            margin-top: 20px;
+        }
+
+        .button {
+            position: fixed;
+            bottom: 16px;
+            left: 16px;
+            width: calc(100% - 32px);
+            height: 46px;
+            background: #808483;
+            color: white;
+            border: none;
+            border-radius: 13px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="heading">DEMO APP</div>
+    <div class="notice">UI preview only</div>
+
+    <div class="container">
+
+        <div class="field">
+            <span class="icon">&#9742;</span>
+            Sample Phone Number
+        </div>
+
+        <div class="field">
+            <span class="icon">&#128274;</span>
+            Sample Password
+        </div>
+
+        <div class="help">Need Help?</div>
+
+    </div>
+
+    <button class="button"
+        onclick="alert('This is a UI demonstration.')">
+        CONTINUE
+    </button>
+
 </body>
+</html>
